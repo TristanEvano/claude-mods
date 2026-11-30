@@ -1,0 +1,18 @@
+{
+  "name": "claude-mods",
+  "description": "Claude Code mods, one repository each.",
+  "owner": {
+    "name": "TristanEvano",
+    "url": "https://github.com/TristanEvano"
+  },
+  "plugins": [
+    {
+      "name": "routine",
+      "source": {
+        "source": "github",
+        "repo": "TristanEvano/routine"
+      },
+      "description": "Routine: the session's GitLab MR, Jira ticket and Sentry issues in a pane beside the chat."
+    }
+  ]
+}
