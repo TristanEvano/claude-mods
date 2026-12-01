@@ -13,6 +13,14 @@
         "repo": "TristanEvano/routine"
       },
       "description": "Routine: the session's GitLab MR, Jira ticket and Sentry issues in a pane beside the chat."
+    },
+    {
+      "name": "docker-band",
+      "source": {
+        "source": "github",
+        "repo": "TristanEvano/docker-band"
+      },
+      "description": "Band above the prompt: state of the project's docker compose services, with a button to start the stopped ones."
     }
   ]
 }
