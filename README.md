@@ -26,6 +26,29 @@ claude plugin marketplace update claude-mods
 claude plugin update routine@claude-mods --scope user
 ```
 
+Les options d'un mod se règlent avec `/plugin configure <mod>@claude-mods` (ou `--config CLE=VALEUR` à
+l'installation). Une désinstallation efface ces options : les repasser à la réinstallation.
+
+## Dépannage
+
+**`Failed to clone repository` à l'installation ou à la mise à jour.** Claude Code peut télécharger les dépôts en SSH
+(`git@github.com:…`). Sans clé SSH enregistrée sur votre compte GitHub, le téléchargement échoue, parfois après un
+long blocage. Faites passer git par HTTPS pour GitHub, avec les accès de `gh` :
+
+```bash
+gh auth login
+gh auth setup-git
+git config --global url."https://github.com/".insteadOf git@github.com:
+```
+
+Puis relancez l'installation. Si une commande reste bloquée sur `Installing plugin…`, arrêtez-la (Ctrl+C) avant de
+relancer.
+
+**`Repository not found` ou accès refusé.** Les dépôts sont privés : votre compte GitHub doit être invité sur la
+marketplace et sur le dépôt de chaque mod installé.
+
+**Un mod installé ne s'affiche pas.** Les mods se chargent au démarrage : redémarrez Claude Code (ou `/reload-plugins`).
+
 ## Ajouter un mod
 
 Créer son dépôt, puis ajouter une entrée dans `.claude-plugin/marketplace.json` :
