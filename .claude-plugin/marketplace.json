@@ -21,6 +21,14 @@
         "repo": "TristanEvano/docker-wrapper"
       },
       "description": "Band above the prompt: state of the project's docker compose services, with a button to start the stopped ones."
+    },
+    {
+      "name": "session-manager",
+      "source": {
+        "source": "github",
+        "repo": "TristanEvano/session-manager"
+      },
+      "description": "Band above the prompt: turn, speed, cost, prompt cache countdown and context fill, with a picto driving cache-tax's keep-warm."
     }
   ]
 }
