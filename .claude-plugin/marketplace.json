@@ -29,6 +29,14 @@
         "repo": "TristanEvano/session-manager"
       },
       "description": "Band above the prompt: turn, speed, cost, prompt cache countdown and context fill, with a picto driving cache-tax's keep-warm."
+    },
+    {
+      "name": "ez-flow",
+      "source": {
+        "source": "github",
+        "repo": "TristanEvano/ez-flow"
+      },
+      "description": "A pane that walks a gitflow hotfix or release through its steps: tag, merges, MRs, changelogs, Jira tickets."
     }
   ]
 }
